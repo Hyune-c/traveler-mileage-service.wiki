@@ -1,4 +1,4 @@
-## request sample
+## Http Request Sample
 
 ### 리뷰 작성 - 내용+사진+최초 = 포인트 3점
 ```
